@@ -45,6 +45,12 @@ current_focus:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=gearrington&theme=catppuccin-mocha&hide_border=true&bg_color=1e1e2e" width="95%" />
 </p>
 
+### Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gearrington/gearrington/output/github-snake-dark.svg" />
+</p>
+
 ---
 
 <p align="center">
